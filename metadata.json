@@ -1,0 +1,6 @@
+{
+  "name": "ذهب الغرب — Wild West Gold",
+  "description": "منصة لعبة ذهب الغرب التفاعلية — اختر مستوى الصعوبة، ضع رهانك، واكتشف الذهب وتجنب الديناميت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
